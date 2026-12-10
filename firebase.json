@@ -1,0 +1,26 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "sylago-2bf96",
+          "appId": "1:720553393940:android:82b592c4b47dd45cdc0c01",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "sylago-2bf96",
+          "configurations": {
+            "android": "1:720553393940:android:82b592c4b47dd45cdc0c01",
+            "web": "1:720553393940:web:2c88fb0cd49970fadc0c01",
+            "windows": "1:720553393940:web:9f2a45f54d11f2b1dc0c01"
+          }
+        }
+      }
+    }
+  }
+}

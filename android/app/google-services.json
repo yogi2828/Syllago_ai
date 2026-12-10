@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "720553393940",
+    "project_id": "sylago-2bf96",
+    "storage_bucket": "sylago-2bf96.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:720553393940:android:82b592c4b47dd45cdc0c01",
+        "android_client_info": {
+          "package_name": "com.syllagoai.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "720553393940-e8kr348hao8dat0m979t0ev9q5cndd70.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.syllagoai.app",
+            "certificate_hash": "fa91ae8640d6ee35b0adb6f7bed9bdf4ea8efce0"
+          }
+        },
+        {
+          "client_id": "720553393940-t17qu1ddvk6b4dv61rcp274h9bav9i11.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDB1D9rST0j1B_9HYJ6riUWAnH1tUOHHHU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "720553393940-t17qu1ddvk6b4dv61rcp274h9bav9i11.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
